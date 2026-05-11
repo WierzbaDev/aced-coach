@@ -594,6 +594,33 @@
     .contact-grid { grid-template-columns: 1fr; gap: 48px; }
     footer { padding: 32px 24px; }
   }
+
+  /* ── HOTKEYS ── */
+  .hk-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 7px 0;
+      border-bottom: 1px solid var(--border);
+  }
+  .hk-row:last-child { border-bottom: none; }
+  .hk-row kbd {
+      background: var(--surface);
+      border: 1px solid var(--border-hi);
+      border-radius: 3px;
+      padding: 3px 8px;
+      font-family: 'Space Mono', monospace;
+      font-size: 10px;
+      color: var(--cyan);
+      white-space: nowrap;
+      flex-shrink: 0;
+      min-width: 90px;
+      text-align: center;
+  }
+  .hk-row span {
+      font-size: 11px;
+      color: var(--dim);
+  }
 </style>
 </head>
 <body>
@@ -606,6 +633,7 @@
     <a href="#how">How it works</a>
     <a href="#pricing">Pricing</a>
     <a href="#faq">FAQ</a>
+    <a href="#download">Download</a>
     <a href="#contact" class="nav-cta">Get Access</a>
   </div>
 </nav>
@@ -628,6 +656,50 @@
   <div class="invisible-badge fade-up delay-4">
     INVISIBLE ON SCREEN SHARE
   </div>
+</section>
+
+<!-- DOWNLOAD -->
+<section id="download" style="background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+    <div class="section-label">Download</div>
+    <h2 class="section-title">Get Aced.</h2>
+    <p class="section-sub">Native desktop app. No browser tab. No Electron. Just install and run.</p>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1px; background: var(--border); border: 1px solid var(--border); max-width: 700px;">
+
+        <!-- macOS -->
+        <div style="background: var(--card); padding: 40px 32px;">
+            <div style="font-size: 9px; letter-spacing: .2em; text-transform: uppercase; color: var(--dim); margin-bottom: 20px;">macOS</div>
+            <div style="font-family: 'Syne', sans-serif; font-weight: 800; font-size: 28px; margin-bottom: 8px;">Mac</div>
+            <div style="font-size: 11px; color: var(--dim); margin-bottom: 4px;">macOS 12 Monterey or later</div>
+            <div style="font-size: 11px; color: var(--dim); margin-bottom: 32px;">Apple Silicon + Intel</div>
+            <a href="#" class="btn-plan btn-plan-fill" style="display: flex; align-items: center; justify-content: center; gap: 10px;">
+                <span>↓</span> Download .dmg
+            </a>
+            <div style="margin-top: 12px; font-size: 10px; color: var(--faint); text-align: center;">v1.0.0 · ~45 MB</div>
+        </div>
+
+        <!-- Windows -->
+        <div style="background: var(--card); padding: 40px 32px; position: relative; overflow: hidden;">
+            <div style="font-size: 9px; letter-spacing: .2em; text-transform: uppercase; color: var(--dim); margin-bottom: 20px;">Windows</div>
+            <div style="font-family: 'Syne', sans-serif; font-weight: 800; font-size: 28px; margin-bottom: 8px; color: var(--faint);">Windows</div>
+            <div style="font-size: 11px; color: var(--faint); margin-bottom: 4px;">Windows 10 / 11</div>
+            <div style="font-size: 11px; color: var(--faint); margin-bottom: 32px;">x64</div>
+            <div class="btn-plan btn-plan-ghost" style="display: flex; align-items: center; justify-content: center; gap: 10px; opacity: .45; cursor: not-allowed; user-select: none;">
+                <span>⏳</span> Coming soon
+            </div>
+            <div style="margin-top: 12px; font-size: 10px; color: var(--faint); text-align: center;">In development</div>
+
+            <!-- watermark -->
+            <div style="position: absolute; top: 16px; right: 16px; font-size: 9px; letter-spacing: .2em; text-transform: uppercase; color: var(--faint); border: 1px solid var(--border); padding: 3px 8px; border-radius: 2px;">Soon</div>
+        </div>
+
+    </div>
+
+    <div style="margin-top: 24px; max-width: 700px;">
+        <div style="background: var(--code-bg); border: 1px solid var(--border); border-left: 2px solid var(--amber); padding: 14px 18px; font-size: 11px; color: var(--dim); border-radius: 2px;">
+            <span style="color: var(--amber);">note</span> &nbsp;macOS may show a Gatekeeper warning on first launch. Right-click → Open to bypass it. This is normal for apps outside the App Store.
+        </div>
+    </div>
 </section>
 
 <!-- FEATURES -->
@@ -673,151 +745,237 @@
       <p>Built as a true desktop app — low memory, persistent background process, instant hotkeys. No browser tab required.</p>
       <span class="feature-tag tag-cyan">Desktop</span>
     </div>
+      <div class="feature-card" data-num="07">
+          <div class="feature-icon">🌫️</div>
+          <h3>Opacity Control</h3>
+          <p>Fade the overlay in and out on the fly — blend it with your screen or make it nearly invisible between answers.</p>
+          <span class="feature-tag tag-amber">Hotkey</span>
+      </div>
+      <div class="feature-card" data-num="08">
+          <div class="feature-icon">🖱️</div>
+          <h3>Click-Through Mode</h3>
+          <p>The overlay passes all clicks to the window underneath — interact with other apps without moving or hiding Aced.</p>
+          <span class="feature-tag tag-green">Undetectable</span>
+      </div>
+      <div class="feature-card" data-num="09">
+          <div class="feature-icon">⌨️</div>
+          <h3>Full Keyboard Control</h3>
+          <p>Scroll responses, trigger actions, and navigate every feature without touching the mouse. No clicks required.</p>
+          <span class="feature-tag tag-cyan">Hotkey</span>
+      </div>
+      <div class="feature-card" data-num="10">
+          <div class="feature-icon">📜</div>
+          <h3>Scroll Without Clicking</h3>
+          <p>Scroll through AI responses using hotkeys — no need to click the overlay window and reveal your focus to anyone watching.</p>
+          <span class="feature-tag tag-purple">Hotkey</span>
+      </div>
   </div>
 </section>
 
 <!-- HOW IT WORKS -->
 <section id="how">
-  <div class="section-label">How it works</div>
-  <h2 class="section-title">Three steps.<br>Zero visibility.</h2>
-  <p class="section-sub">Set it up once. It runs silently every time.</p>
+    <div class="section-label">How it works</div>
+    <h2 class="section-title">Three steps.<br>Zero visibility.</h2>
+    <p class="section-sub">Set it up once. It runs silently every time.</p>
 
-  <div class="steps">
-    <div class="step">
-      <div class="step-num">01</div>
-      <div class="step-content">
-        <h3>Launch Aced in the background</h3>
-        <p>Open the app before your call or interview. It hides itself from any screen sharing or recording tool automatically.</p>
-        <div class="step-code">$ aced --ghost-mode on</div>
-      </div>
+    <div class="steps">
+        <div class="step">
+            <div class="step-num">01</div>
+            <div class="step-content">
+                <h3>Launch Aced before your call</h3>
+                <p>Open the desktop app and it immediately hides itself from any screen sharing or recording software. Ghost mode activates automatically — nobody sees it but you.</p>
+                <div class="step-code">Ctrl + H → toggle visibility</div>
+            </div>
+        </div>
+        <div class="step">
+            <div class="step-num">02</div>
+            <div class="step-content">
+                <h3>Press Ctrl+R to start listening</h3>
+                <p>One hotkey starts recording. Aced picks up the conversation and streams AI coaching directly to your overlay — no window switching, no clicking, no focus required.</p>
+                <div class="step-code">Ctrl + R → toggle recording</div>
+            </div>
+        </div>
+        <div class="step">
+            <div class="step-num">03</div>
+            <div class="step-content">
+                <h3>Screenshot any problem instantly</h3>
+                <p>See a coding challenge or whiteboard task? One hotkey captures and analyzes it. Scroll the AI response without ever touching your mouse.</p>
+                <div class="step-code">Ctrl + S → screenshot + AI analysis</div>
+            </div>
+        </div>
     </div>
-    <div class="step">
-      <div class="step-num">02</div>
-      <div class="step-content">
-        <h3>It listens and coaches live</h3>
-        <p>Aced picks up the conversation and surfaces relevant insights, suggested answers, and key points — visible only on your screen, in real time.</p>
-        <div class="step-code">// listening... 0 latency mode active</div>
-      </div>
+
+    <div style="margin-top: 64px;">
+        <div class="section-label">All hotkeys</div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1px; background: var(--border); border: 1px solid var(--border); max-width: 900px; margin-top: 24px;">
+
+            <div style="background: var(--card); padding: 28px 24px;">
+                <div style="font-size: 9px; letter-spacing: .2em; text-transform: uppercase; color: var(--dim); margin-bottom: 16px;">Recording & AI</div>
+                <div class="hk-row"><kbd>Ctrl + R</kbd><span>Toggle recording</span></div>
+                <div class="hk-row"><kbd>Ctrl + S</kbd><span>Screenshot + AI analysis</span></div>
+                <div class="hk-row"><kbd>Ctrl + C</kbd><span>Clear AI response</span></div>
+            </div>
+
+            <div style="background: var(--card); padding: 28px 24px;">
+                <div style="font-size: 9px; letter-spacing: .2em; text-transform: uppercase; color: var(--dim); margin-bottom: 16px;">Window</div>
+                <div class="hk-row"><kbd>Ctrl + H</kbd><span>Hide / show window</span></div>
+                <div class="hk-row"><kbd>Ctrl + G</kbd><span>Ghost mode (12% opacity)</span></div>
+                <div class="hk-row"><kbd>Ctrl + T</kbd><span>Click-through mode</span></div>
+                <div class="hk-row"><kbd>Ctrl + Q</kbd><span>Quit app</span></div>
+            </div>
+
+            <div style="background: var(--card); padding: 28px 24px;">
+                <div style="font-size: 9px; letter-spacing: .2em; text-transform: uppercase; color: var(--dim); margin-bottom: 16px;">Opacity & Scroll</div>
+                <div class="hk-row"><kbd>Ctrl + [</kbd><span>Opacity −5%</span></div>
+                <div class="hk-row"><kbd>Ctrl + ]</kbd><span>Opacity +5%</span></div>
+                <div class="hk-row"><kbd>Ctrl + \</kbd><span>Reset opacity</span></div>
+                <div class="hk-row"><kbd>Ctrl + K</kbd><span>Scroll response up</span></div>
+                <div class="hk-row"><kbd>Ctrl + J</kbd><span>Scroll response down</span></div>
+            </div>
+
+        </div>
     </div>
-    <div class="step">
-      <div class="step-num">03</div>
-      <div class="step-content">
-        <h3>Screenshot any problem</h3>
-        <p>See a coding challenge or a whiteboard task? Hit the hotkey to screenshot it. Aced analyzes and solves it in seconds.</p>
-        <div class="step-code">⌘ + SHIFT + A → analyzing screenshot...</div>
-      </div>
-    </div>
-  </div>
 </section>
 
 <!-- PRICING -->
 <section id="pricing">
-  <div class="section-label">Pricing</div>
-  <h2 class="section-title">Start free.<br>Scale when ready.</h2>
-  <p class="section-sub">No credit card required to get started. Upgrade when you land the job.</p>
+    <div class="section-label">Pricing</div>
+    <h2 class="section-title">Start free.<br>Scale when ready.</h2>
+    <p class="section-sub">No credit card required to get started. Upgrade when you land the job.</p>
 
-  <div class="pricing-grid">
-    <!-- FREE -->
-    <div class="price-card">
-      <div class="price-tier">Free</div>
-      <div class="price-amount"><span class="free-label">$0</span></div>
-      <div class="price-period">forever</div>
-      <ul class="price-features">
-        <li>Live coaching — limited sessions</li>
-        <li>Screenshot analyzer — 5/day</li>
-        <li>Ghost mode</li>
-        <li class="off">Unlimited sessions</li>
-        <li class="off">Priority AI model</li>
-        <li class="off">Custom coaching style</li>
-      </ul>
-      <a href="#" class="btn-plan btn-plan-ghost">Get started</a>
-    </div>
+    <div class="pricing-grid">
+        <!-- FREE -->
+        <div class="price-card">
+            <div class="price-tier">Free</div>
+            <div class="price-amount"><span class="free-label">$0</span></div>
+            <div class="price-period">forever</div>
+            <ul class="price-features">
+                <li>30 min audio / month</li>
+                <li>10 screenshots / month</li>
+                <li>15 min max session length</li>
+                <li>50K AI tokens / month</li>
+                <li>Ghost mode + all hotkeys</li>
+                <li class="off">Extended sessions</li>
+                <li class="off">Multiple concurrent sessions</li>
+            </ul>
+            <a href="#" class="btn-plan btn-plan-ghost">Get started</a>
+        </div>
 
-    <!-- BASIC -->
-    <div class="price-card featured">
-      <div class="price-badge">Popular</div>
-      <div class="price-tier">Basic</div>
-      <div class="price-amount"><sup>$</sup>19</div>
-      <div class="price-period">per month</div>
-      <ul class="price-features">
-        <li>Unlimited live coaching sessions</li>
-        <li>Screenshot analyzer — unlimited</li>
-        <li>Ghost mode</li>
-        <li>Interview mode</li>
-        <li class="off">Priority AI model</li>
-        <li class="off">Custom coaching style</li>
-      </ul>
-      <a href="#" class="btn-plan btn-plan-fill">Get Basic</a>
-    </div>
+        <!-- BASIC -->
+        <div class="price-card featured">
+            <div class="price-badge">Popular</div>
+            <div class="price-tier">Basic</div>
+            <div class="price-amount"><sup>$</sup>19</div>
+            <div class="price-period">per month</div>
+            <ul class="price-features">
+                <li>300 min audio / month</li>
+                <li>100 screenshots / month</li>
+                <li>2 hr max session length</li>
+                <li>500K AI tokens / month</li>
+                <li>Ghost mode + all hotkeys</li>
+                <li>Interview mode</li>
+                <li class="off">Multiple concurrent sessions</li>
+            </ul>
+            <a href="#" class="btn-plan btn-plan-fill">Get Basic</a>
+        </div>
 
-    <!-- PRO -->
-    <div class="price-card">
-      <div class="price-tier">Pro</div>
-      <div class="price-amount"><sup>$</sup>49</div>
-      <div class="price-period">per month</div>
-      <ul class="price-features">
-        <li>Everything in Basic</li>
-        <li>Priority AI model (fastest)</li>
-        <li>Custom coaching style & persona</li>
-        <li>Advanced analytics & session recap</li>
-        <li>Early access to new features</li>
-        <li>Priority support</li>
-      </ul>
-      <a href="#" class="btn-plan btn-plan-ghost">Get Pro</a>
+        <!-- PRO -->
+        <div class="price-card">
+            <div class="price-tier">Pro</div>
+            <div class="price-amount"><sup>$</sup>49</div>
+            <div class="price-period">per month</div>
+            <ul class="price-features">
+                <li>2,000 min audio / month</li>
+                <li>500 screenshots / month</li>
+                <li>8 hr max session length</li>
+                <li>2M AI tokens / month</li>
+                <li>3 concurrent sessions</li>
+                <li>Ghost mode + all hotkeys</li>
+                <li>Interview mode + priority AI</li>
+            </ul>
+            <a href="#" class="btn-plan btn-plan-ghost">Get Pro</a>
+        </div>
     </div>
-  </div>
 </section>
 
 <!-- FAQ -->
 <section id="faq">
-  <div class="section-label">FAQ</div>
-  <h2 class="section-title">Questions.</h2>
-  <p class="section-sub">Everything you need to know before your next interview.</p>
+    <div class="section-label">FAQ</div>
+    <h2 class="section-title">Questions.</h2>
+    <p class="section-sub">Everything you need to know before your next interview.</p>
 
-  <div class="faq-list">
-    <div class="faq-item open">
-      <button class="faq-q">
-        Is Aced really invisible during screen sharing?
-        <span class="faq-icon">+</span>
-      </button>
-      <div class="faq-a">Yes. Aced uses OS-level window exclusion techniques so the app window is completely excluded from any screen capture or sharing software, including Zoom, Google Meet, Teams, and OBS.</div>
+    <div class="faq-list">
+        <div class="faq-item open">
+            <button class="faq-q">
+                Is Aced really invisible during screen sharing?
+                <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">Yes. Aced uses OS-level window exclusion techniques so the app window is completely excluded from any screen capture or sharing software, including Zoom, Google Meet, Teams, and OBS.</div>
+        </div>
+        <div class="faq-item">
+            <button class="faq-q">
+                Will it show up in my taskbar or dock?
+                <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">No. Aced is designed to stay out of sight entirely — it does not appear in the taskbar on Windows or the dock on macOS while running in the background. Your interviewer won't spot it anywhere on your screen.</div>
+        </div>
+        <div class="faq-item">
+            <button class="faq-q">
+                Does it require internet to work?
+                <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">Yes — Aced connects to AI models in real time to generate coaching suggestions. A stable internet connection ensures sub-second response times.</div>
+        </div>
+        <div class="faq-item">
+            <button class="faq-q">
+                What platforms does Aced support?
+                <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">Aced is a native desktop app available on macOS and Windows. Linux support is planned for a future release.</div>
+        </div>
+        <div class="faq-item">
+            <button class="faq-q">
+                What kind of interviews does it work best for?
+                <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">Aced is optimized for technical interviews (coding, system design), behavioral interviews (STAR format), business case interviews, and general professional conversations or sales calls.</div>
+        </div>
+        <div class="faq-item">
+            <button class="faq-q">
+                Does it record my audio permanently?
+                <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">No. Audio is streamed in real time to generate responses and is never written to disk or stored on our servers. Once your session ends, nothing is retained. Microphone access is required, but recording stops the moment you toggle it off with Ctrl + R.</div>
+        </div>
+        <div class="faq-item">
+            <button class="faq-q">
+                What happens when I hit my monthly limit?
+                <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">When you reach your plan's limit — whether audio minutes, screenshots, or AI tokens — Aced shows an in-app notification and pauses that feature until your billing cycle resets. You can upgrade at any time to immediately restore access. No data is lost and the app keeps running.</div>
+        </div>
+        <div class="faq-item">
+            <button class="faq-q">
+                Can I use Aced without a mouse?
+                <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">Yes — Aced is fully operable via keyboard alone. Every core action has a global hotkey: start recording (Ctrl + R), take a screenshot (Ctrl + S), scroll responses (Ctrl + J / K), toggle visibility (Ctrl + H), and more. You never need to click into the window or shift focus away from your interview.</div>
+        </div>
+        <div class="faq-item">
+            <button class="faq-q">
+                Can I cancel my subscription anytime?
+                <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">Absolutely. Cancel anytime from your account settings. You keep access until the end of your billing period, no questions asked.</div>
+        </div>
+        <div class="faq-item">
+            <button class="faq-q">
+                Is my conversation data stored?
+                <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">We process audio locally where possible and do not permanently store your conversations. Session data is discarded after your session ends.</div>
+        </div>
     </div>
-    <div class="faq-item">
-      <button class="faq-q">
-        Does it require internet to work?
-        <span class="faq-icon">+</span>
-      </button>
-      <div class="faq-a">Yes — Aced connects to AI models in real time to generate coaching suggestions. A stable internet connection ensures sub-second response times.</div>
-    </div>
-    <div class="faq-item">
-      <button class="faq-q">
-        What platforms does Aced support?
-        <span class="faq-icon">+</span>
-      </button>
-      <div class="faq-a">Aced is a native desktop app. It currently supports macOS and Windows. Linux support is planned for a future release.</div>
-    </div>
-    <div class="faq-item">
-      <button class="faq-q">
-        What kind of interviews does it work best for?
-        <span class="faq-icon">+</span>
-      </button>
-      <div class="faq-a">Aced is optimized for technical interviews (coding, system design), behavioral interviews (STAR format), business case interviews, and general professional conversations or sales calls.</div>
-    </div>
-    <div class="faq-item">
-      <button class="faq-q">
-        Can I cancel my subscription anytime?
-        <span class="faq-icon">+</span>
-      </button>
-      <div class="faq-a">Absolutely. Cancel anytime from your account settings. You keep access until the end of your billing period, no questions asked.</div>
-    </div>
-    <div class="faq-item">
-      <button class="faq-q">
-        Is my conversation data stored?
-        <span class="faq-icon">+</span>
-      </button>
-      <div class="faq-a">We process audio locally where possible and do not permanently store your conversations. Session data is discarded after your session ends.</div>
-    </div>
-  </div>
 </section>
 
 <!-- CONTACT -->
